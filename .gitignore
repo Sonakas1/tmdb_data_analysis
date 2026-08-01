@@ -1,0 +1,25 @@
+# IDE
+.idea/
+.vscode/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Data (большие файлы)
+data/raw/
+*.csv
+*.parquet
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Secrets
+.env
+*.log
